@@ -8,8 +8,8 @@ scalable: false
 
 options:
 - version: '0'
-  tag: 0-r11
-  digest: sha256:e0c7d67d9b13c926a4a4505f86e4cac99100aacffc46f6c029e3c76eaa603e51
+  tag: 0-r12
+  digest: sha256:3ebc54d0c2eb62b65cd1fba4fe18c652b35b58382c346beb3f4ce354578d0b02
   default: true
 
 labels:
